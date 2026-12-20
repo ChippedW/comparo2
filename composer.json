@@ -9,7 +9,7 @@
         "ext-mbstring": "*",
         "ext-iconv": "*",
         "ext-zlib": "*",
-        "smarty/smarty": "^5.9.4"
+        "smarty/smarty": "^5.9.5"
     },
     "config": {
         "platform": {

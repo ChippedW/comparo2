@@ -88,3 +88,6 @@ L'affichage d'un comparo déjà créé ne change pas : il prenait déjà moins d
 - La connexion avec des comptes créés par l'ancienne version, y compris avec un mot de passe accentué :
   le mot de passe est reconnu, puis converti en bcrypt.
 - Toutes les pages testées dans un navigateur, sans erreur JavaScript.
+
+Versions utilisées pour ces tests : PHP 8.4.29, MariaDB 11.8.10 et Apache 2.4.72.
+L'ancienne version servait de référence, sous PHP 7.4.33 et MariaDB 10.5.29.
