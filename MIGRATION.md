@@ -36,6 +36,9 @@ rm -f templates_c/*.php
 `templates_c` contient les pages préparées par Smarty. Le serveur web doit pouvoir y écrire, et l'ancien contenu
 doit être vidé.
 
+Pour savoir si une faille a été publiée depuis dans Smarty, lancer de temps en temps `composer audit`.
+S'il signale quelque chose, `composer update` installe la version corrigée.
+
 Les anciens dossiers `inc/smarty/`, `js/ui/`, `js/flot/`, `js/markitup/`, `js/theme/` et `styles/colorpicker/`
 ne servent plus. `git pull` les supprime ; avec une copie manuelle des fichiers, il faut les effacer soi-même.
 

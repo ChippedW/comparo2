@@ -4,20 +4,20 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "77e0081b7c51ab2e3909215e59fa0b95",
+    "content-hash": "eb122a49e1c03b068383dd0779b7aab4",
     "packages": [
         {
             "name": "smarty/smarty",
-            "version": "v5.9.2",
+            "version": "v5.9.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/smarty-php/smarty.git",
-                "reference": "61774d5d75f448a3ae9f66fe5e012c258cd56bee"
+                "reference": "4ce91d1663c1341e51f8bc2d7e03ee4e048e16ef"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/smarty-php/smarty/zipball/61774d5d75f448a3ae9f66fe5e012c258cd56bee",
-                "reference": "61774d5d75f448a3ae9f66fe5e012c258cd56bee",
+                "url": "https://api.github.com/repos/smarty-php/smarty/zipball/4ce91d1663c1341e51f8bc2d7e03ee4e048e16ef",
+                "reference": "4ce91d1663c1341e51f8bc2d7e03ee4e048e16ef",
                 "shasum": ""
             },
             "require": {
@@ -72,7 +72,7 @@
             "support": {
                 "forum": "https://github.com/smarty-php/smarty/discussions",
                 "issues": "https://github.com/smarty-php/smarty/issues",
-                "source": "https://github.com/smarty-php/smarty/tree/v5.9.2"
+                "source": "https://github.com/smarty-php/smarty/tree/v5.9.4"
             },
             "funding": [
                 {
@@ -80,8 +80,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-20T21:26:22+00:00",
-            "published-time": "2026-12-20T21:26:45+00:00"
+            "time": "2026-12-20T23:16:51+00:00",
+            "published-time": "2026-12-20T23:17:03+00:00"
         },
         {
             "name": "symfony/polyfill-mbstring",
